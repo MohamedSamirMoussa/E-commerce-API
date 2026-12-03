@@ -5,7 +5,7 @@ import { CartService } from "./cart.service";
 
 
 @Module({
-    exports: [],
+    exports: [ ],
     imports: [CartModel],
     controllers: [CartController],
     providers: [CartService, CartRepository],
